@@ -100,3 +100,5 @@ copy these files into the same paths (package `com.example.weatherapp`):
   weather icons. Check the emulator's Wi-Fi / mobile data.
 - **“City not found”:** check the spelling — e.g. `Lahore`, `Islamabad`,
   `London`. The API is case-insensitive.
+<img width="1080" height="2400" alt="Screenshot_20261204_120624" src="https://github.com/user-attachments/assets/3f5b2994-e26b-47b4-89c5-5b299d81e491" />
+<img width="1080" height="2400" alt="Screenshot_20261204_120656" src="https://github.com/user-attachments/assets/5b8ee5df-a7a8-4cd3-a2ae-c12b01adf94e" />
